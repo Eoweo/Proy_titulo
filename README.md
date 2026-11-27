@@ -27,7 +27,6 @@ Hay que leerlos con tres cuidados. Son una cota superior, porque el pronóstico 
 | [`01_Documentos_finales`](01_Documentos_finales/) | Informe final, presentación final, recomendaciones de integración y documentación técnica | Todos |
 | [`02_Documentos_complementarios`](02_Documentos_complementarios/) | Registro de supuestos, matriz de cumplimiento y cumplimiento del protocolo de evaluación | Quien revise el encargo |
 | [`03_Modelo_de_despacho`](03_Modelo_de_despacho/) | Código del motor, insumos, resultados, figuras y pruebas. Tiene su propio README | Equipo técnico |
-| [`04_Anexos_tecnicos`](04_Anexos_tecnicos/) | Código del Hito 1 que generó insumos del modelo y variante del motor con horizonte de 48 horas | Equipo técnico |
 
 ## Por dónde empezar
 
@@ -71,5 +70,3 @@ Hay que leerlos con tres cuidados. Son una cota superior, porque el pronóstico 
 ## Equipo
 
 Grupo 05, IEE3112, Pontificia Universidad Católica de Chile: Pablo Pérez, Domingo Lecaros, Matías Zañartu, Carlos Moreno y Maximiliano Ormeño.
-
-Para verificar que los archivos llegaron completos, use el archivo [`CHECKSUMS.txt`](CHECKSUMS.txt) que está en la raíz de la entrega.
