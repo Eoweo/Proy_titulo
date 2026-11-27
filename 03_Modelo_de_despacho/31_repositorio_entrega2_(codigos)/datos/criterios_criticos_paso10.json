@@ -1,0 +1,129 @@
+{
+  "anio": 2024,
+  "nodos": [
+    "Crucero 220",
+    "Cardones 220",
+    "Bolero 220"
+  ],
+  "dias_completos": {
+    "Crucero 220": 351,
+    "Cardones 220": 351,
+    "Bolero 220": 351
+  },
+  "umbrales_criticos": {
+    "Crucero 220": {
+      "precio_alto_media": 82.52,
+      "precio_alto_pico": 216.0,
+      "spread_extremo": 184.46,
+      "sin_arbitraje": 59.96,
+      "atipico": 36.68
+    },
+    "Cardones 220": {
+      "precio_alto_media": 79.68,
+      "precio_alto_pico": 205.71,
+      "spread_extremo": 172.58,
+      "sin_arbitraje": 56.06,
+      "atipico": 35.04
+    },
+    "Bolero 220": {
+      "precio_alto_media": 83.06,
+      "precio_alto_pico": 219.25,
+      "spread_extremo": 186.33,
+      "sin_arbitraje": 60.37,
+      "atipico": 37.44
+    }
+  },
+  "criterios": {
+    "precio_alto": "media diaria ≥ P95 o máximo horario ≥ P99 del año",
+    "spread_extremo": "spread cronológico de 4 h ≥ P95",
+    "sin_arbitraje": "spread cronológico de 4 h ≤ P5",
+    "atipico_para_su_mes": "distancia RMSE al centroide de su grupo ≥ P95"
+  },
+  "n_criticos": {
+    "Bolero 220": {
+      "precio_alto": 31,
+      "spread_extremo": 18,
+      "sin_arbitraje": 18,
+      "atipico_para_su_mes": 18,
+      "critico": 50
+    },
+    "Cardones 220": {
+      "precio_alto": 28,
+      "spread_extremo": 18,
+      "sin_arbitraje": 18,
+      "atipico_para_su_mes": 18,
+      "critico": 48
+    },
+    "Crucero 220": {
+      "precio_alto": 32,
+      "spread_extremo": 18,
+      "sin_arbitraje": 18,
+      "atipico_para_su_mes": 18,
+      "critico": 52
+    }
+  },
+  "k_por_mes": {
+    "1": {
+      "Bolero 220": 2,
+      "Cardones 220": 2,
+      "Crucero 220": 2
+    },
+    "2": {
+      "Bolero 220": 3,
+      "Cardones 220": 3,
+      "Crucero 220": 3
+    },
+    "3": {
+      "Bolero 220": 1,
+      "Cardones 220": 1,
+      "Crucero 220": 1
+    },
+    "4": {
+      "Bolero 220": 2,
+      "Cardones 220": 2,
+      "Crucero 220": 2
+    },
+    "5": {
+      "Bolero 220": 2,
+      "Cardones 220": 2,
+      "Crucero 220": 2
+    },
+    "6": {
+      "Bolero 220": 2,
+      "Cardones 220": 2,
+      "Crucero 220": 2
+    },
+    "7": {
+      "Bolero 220": 3,
+      "Cardones 220": 3,
+      "Crucero 220": 3
+    },
+    "8": {
+      "Bolero 220": 1,
+      "Cardones 220": 1,
+      "Crucero 220": 1
+    },
+    "9": {
+      "Bolero 220": 2,
+      "Cardones 220": 1,
+      "Crucero 220": 2
+    },
+    "10": {
+      "Bolero 220": 2,
+      "Cardones 220": 2,
+      "Crucero 220": 2
+    },
+    "11": {
+      "Bolero 220": 2,
+      "Cardones 220": 2,
+      "Crucero 220": 2
+    },
+    "12": {
+      "Bolero 220": 1,
+      "Cardones 220": 1,
+      "Crucero 220": 1
+    }
+  },
+  "metodo_dias_tipo": "k-medias sobre la curva horaria de 24 h en USD/MWh, k en {2,3,4} por silueta, sin grupos de un día",
+  "alcance": "Pagos por potencia fuera de alcance; se mide arbitraje. 2025 reservado."
+}

@@ -1,0 +1,7 @@
+caso,días,n,captura %
+Propuesta sin bandas,sin congestión,926,89.52414683738441
+Propuesta sin bandas,con congestión,478,84.85017143114378
+Base 2 (PCP),sin congestión,926,87.07549401094097
+Base 2 (PCP),con congestión,478,82.55848324957407
+Base 1,sin congestión,926,81.13892393132802
+Base 1,con congestión,478,76.04527559010373

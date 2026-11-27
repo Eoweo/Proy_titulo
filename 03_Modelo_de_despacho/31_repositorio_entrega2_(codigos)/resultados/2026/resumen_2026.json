@@ -1,0 +1,17 @@
+{
+  "ventana": [
+    "2026-01-01",
+    "2026-08-26"
+  ],
+  "dias_completos": {
+    "CRUCERO_______220": 235,
+    "CARDONES______220": 235
+  },
+  "bootstrap": {
+    "replicas": 2000,
+    "bloque_dias": 7,
+    "semilla": 20261115
+  },
+  "cierre_mwh": 120.36,
+  "motor": "equipo_2026-11-15/codigo_y_resultados/backtesting_sin_bandas.py"
+}

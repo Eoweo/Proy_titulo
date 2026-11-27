@@ -1,0 +1,93 @@
+sensibilidad,año,escenario,método,días,aporte [kUSD],% de su techo,vs referencia [kUSD],vs referencia [%],ciclos
+error de predicción,2024,"PCP (Base 2), referencia",base2,698,12760.0,88.78,0.0,0.0,689.65
+error de predicción,2025,"PCP (Base 2), referencia",base2,722,12395.8,81.89,0.0,0.0,716.14
+error de predicción,2024,pronóstico tal cual,propuesta sin bandas,698,13013.45,90.55,0.0,0.0,712.02
+error de predicción,2025,pronóstico tal cual,propuesta sin bandas,724,12880.97,84.88,0.0,0.0,742.38
+error de predicción,2024,error +10%,propuesta sin bandas,698,12548.75,87.31,-464.7,-3.57,712.63
+error de predicción,2025,error +10%,propuesta sin bandas,724,12281.58,80.93,-599.38,-4.65,742.97
+error de predicción,2024,error +20%,propuesta sin bandas,698,12284.19,85.47,-729.27,-5.6,712.96
+error de predicción,2025,error +20%,propuesta sin bandas,724,11978.2,78.93,-902.77,-7.01,742.87
+error de predicción,2024,error +50%,propuesta sin bandas,698,11770.8,81.9,-1242.65,-9.55,711.61
+error de predicción,2025,error +50%,propuesta sin bandas,724,11270.7,74.27,-1610.27,-12.5,740.56
+capacidad,2024,4 h,base1,698,11875.98,82.63,0.0,0.0,647.69
+capacidad,2024,6 h,base1,698,12133.87,62.98,257.89,2.17,442.3
+capacidad,2024,8 h,base1,698,12184.92,55.98,308.93,2.6,333.03
+capacidad,2024,4 h,base2,698,12760.0,88.78,0.0,0.0,689.65
+capacidad,2024,6 h,base2,698,17384.7,90.23,4624.69,36.24,631.18
+capacidad,2024,8 h,base2,698,19707.15,90.54,6947.15,54.44,538.69
+capacidad,2024,4 h,propuesta sin bandas,698,13013.45,90.55,0.0,0.0,712.02
+capacidad,2024,6 h,propuesta sin bandas,698,17896.03,92.89,4882.58,37.52,641.55
+capacidad,2024,8 h,propuesta sin bandas,698,20332.83,93.41,7319.38,56.24,548.32
+capacidad,2024,4 h,techo,698,14372.06,100.0,0.0,0.0,691.91
+capacidad,2024,6 h,techo,698,19266.79,100.0,4894.74,34.06,638.31
+capacidad,2024,8 h,techo,698,21767.03,100.0,7394.97,51.45,547.03
+capacidad,2025,4 h,base1,724,11479.58,75.64,0.0,0.0,668.63
+capacidad,2025,6 h,base1,724,11722.12,58.47,242.54,2.11,455.9
+capacidad,2025,8 h,base1,724,11770.82,52.47,291.24,2.54,342.73
+capacidad,2025,4 h,base2,722,12395.8,81.89,0.0,0.0,716.14
+capacidad,2025,6 h,base2,722,16840.51,84.18,4444.71,35.86,652.48
+capacidad,2025,8 h,base2,722,18799.11,83.95,6403.31,51.66,548.87
+capacidad,2025,4 h,propuesta sin bandas,724,12880.97,84.88,0.0,0.0,742.38
+capacidad,2025,6 h,propuesta sin bandas,724,17470.96,87.15,4589.99,35.63,661.76
+capacidad,2025,8 h,propuesta sin bandas,724,19598.11,87.35,6717.14,52.15,559.9
+capacidad,2025,4 h,techo,724,15176.08,100.0,0.0,0.0,721.97
+capacidad,2025,6 h,techo,724,20047.8,100.0,4871.72,32.1,656.51
+capacidad,2025,8 h,techo,724,22435.02,100.0,7258.94,47.83,557.86
+eficiencia,2024,baja,base1,698,11299.46,81.5,-576.52,-4.85,640.49
+eficiencia,2024,base,base1,698,11875.98,82.63,0.0,0.0,647.69
+eficiencia,2024,alta,base1,698,12371.68,83.18,495.7,4.17,650.66
+eficiencia,2024,baja,base2,698,12264.42,88.46,-495.59,-3.88,685.73
+eficiencia,2024,base,base2,698,12760.0,88.78,0.0,0.0,689.65
+eficiencia,2024,alta,base2,698,13234.41,88.98,474.4,3.72,691.45
+eficiencia,2024,baja,propuesta sin bandas,698,12541.19,90.45,-472.26,-3.63,703.74
+eficiencia,2024,base,propuesta sin bandas,698,13013.45,90.55,0.0,0.0,712.02
+eficiencia,2024,alta,propuesta sin bandas,698,13491.08,90.71,477.63,3.67,722.57
+eficiencia,2024,baja,techo,698,13865.09,100.0,-506.96,-3.53,689.88
+eficiencia,2024,base,techo,698,14372.06,100.0,0.0,0.0,691.91
+eficiencia,2024,alta,techo,698,14873.02,100.0,500.96,3.49,693.55
+eficiencia,2025,baja,base1,724,10888.62,74.48,-590.96,-5.15,660.6
+eficiencia,2025,base,base1,724,11479.58,75.64,0.0,0.0,668.63
+eficiencia,2025,alta,base1,724,12002.31,76.33,522.73,4.55,672.55
+eficiencia,2025,baja,base2,722,11883.46,81.49,-512.34,-4.13,713.3
+eficiencia,2025,base,base2,722,12395.8,81.89,0.0,0.0,716.14
+eficiencia,2025,alta,base2,722,12888.23,82.17,492.43,3.97,717.8
+eficiencia,2025,baja,propuesta sin bandas,724,12371.44,84.62,-509.53,-3.96,734.85
+eficiencia,2025,base,propuesta sin bandas,724,12880.97,84.88,0.0,0.0,742.38
+eficiencia,2025,alta,propuesta sin bandas,724,13385.66,85.12,504.69,3.92,753.92
+eficiencia,2025,baja,techo,724,14620.29,100.0,-555.79,-3.66,718.83
+eficiencia,2025,base,techo,724,15176.08,100.0,0.0,0.0,721.97
+eficiencia,2025,alta,techo,724,15725.24,100.0,549.16,3.62,725.33
+modelo de pronóstico,2024,PCP a las 12:00 (Base 2),base2,698,12760.0,88.78,0.0,0.0,689.65
+modelo de pronóstico,2025,PCP a las 12:00 (Base 2),base2,722,12395.8,81.89,0.0,0.0,716.14
+modelo de pronóstico,2024,PCP del día (sale después del corte),base2,302,6380.02,90.28,188.23,3.04,297.64
+modelo de pronóstico,2025,PCP del día (sale después del corte),base2,434,6947.9,84.43,93.66,1.37,429.25
+modelo de pronóstico,2024,lightgbm,propuesta sin bandas,698,13013.45,90.55,0.0,0.0,712.02
+modelo de pronóstico,2025,lightgbm,propuesta sin bandas,724,12880.97,84.88,0.0,0.0,742.38
+modelo de pronóstico,2024,ridge,propuesta sin bandas,698,13034.22,90.69,20.77,0.16,705.42
+modelo de pronóstico,2025,ridge,propuesta sin bandas,724,12809.93,84.41,-71.04,-0.55,736.74
+modelo de pronóstico,2024,hist_gbm,propuesta sin bandas,698,12989.29,90.38,-24.16,-0.19,703.61
+modelo de pronóstico,2025,hist_gbm,propuesta sin bandas,724,12831.94,84.55,-49.03,-0.38,738.55
+costo por descarga,2024,0 USD/MWh,base2,698,12760.0,88.78,0.0,0.0,689.65
+costo por descarga,2024,1 USD/MWh,base2,698,12753.57,88.74,-6.43,-0.05,689.05
+costo por descarga,2024,2 USD/MWh,base2,698,12742.02,88.66,-17.98,-0.14,688.13
+costo por descarga,2024,5 USD/MWh,base2,698,12736.9,88.62,-23.1,-0.18,687.27
+costo por descarga,2024,10 USD/MWh,base2,698,12685.06,88.26,-74.94,-0.59,682.44
+costo por descarga,2024,15 USD/MWh,base2,698,12606.07,87.71,-153.93,-1.21,675.15
+costo por descarga,2024,0 USD/MWh,propuesta sin bandas,698,13013.45,90.55,0.0,0.0,712.02
+costo por descarga,2024,1 USD/MWh,propuesta sin bandas,698,13014.91,90.56,1.46,0.01,700.54
+costo por descarga,2024,2 USD/MWh,propuesta sin bandas,698,13015.99,90.56,2.54,0.02,697.63
+costo por descarga,2024,5 USD/MWh,propuesta sin bandas,698,13017.59,90.58,4.14,0.03,693.85
+costo por descarga,2024,10 USD/MWh,propuesta sin bandas,698,13018.2,90.58,4.75,0.04,691.09
+costo por descarga,2024,15 USD/MWh,propuesta sin bandas,698,13010.31,90.53,-3.14,-0.02,689.22
+costo por descarga,2025,0 USD/MWh,base2,722,12395.8,81.89,0.0,0.0,716.14
+costo por descarga,2025,1 USD/MWh,base2,722,12389.23,81.85,-6.56,-0.05,715.19
+costo por descarga,2025,2 USD/MWh,base2,722,12385.29,81.82,-10.51,-0.08,714.73
+costo por descarga,2025,5 USD/MWh,base2,722,12376.72,81.76,-19.08,-0.15,713.83
+costo por descarga,2025,10 USD/MWh,base2,722,12298.84,81.25,-96.96,-0.78,707.25
+costo por descarga,2025,15 USD/MWh,base2,722,12113.81,80.03,-281.99,-2.27,693.78
+costo por descarga,2025,0 USD/MWh,propuesta sin bandas,724,12880.97,84.88,0.0,0.0,742.38
+costo por descarga,2025,1 USD/MWh,propuesta sin bandas,724,12879.27,84.87,-1.7,-0.01,727.5
+costo por descarga,2025,2 USD/MWh,propuesta sin bandas,724,12880.77,84.88,-0.19,-0.0,724.85
+costo por descarga,2025,5 USD/MWh,propuesta sin bandas,724,12878.01,84.86,-2.96,-0.02,722.29
+costo por descarga,2025,10 USD/MWh,propuesta sin bandas,724,12873.18,84.83,-7.79,-0.06,720.0
+costo por descarga,2025,15 USD/MWh,propuesta sin bandas,724,12864.93,84.77,-16.04,-0.12,717.21

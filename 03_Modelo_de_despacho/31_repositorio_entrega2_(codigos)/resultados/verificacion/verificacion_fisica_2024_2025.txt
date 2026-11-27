@@ -1,0 +1,23 @@
+=== Chequeos físicos por caso (número de horas que fallan) ===
+                      horas  carga_y_descarga_simultaneas  carga_sobre_60MW  descarga_sobre_60MW  inyeccion_sobre_60MW  importacion_desde_red  carga_mayor_al_sol  energia_fuera_de_rango  max_error_balance_energia_MWh  max_error_balance_inyeccion_MW
+caso                                                                                                                                                                                                                                                    
+base0                 34124                             0                 0                    0                     0                      0                   0                       0                            0.0                             0.0
+base1                 34124                             0                 0                    0                     0                      0                   0                       0                            0.0                             0.0
+base2                 34124                             0                 0                    0                     0                      0                   0                       0                            0.0                             0.0
+costo_incurrido       34124                             0                 0                    0                     0                      0                   0                       0                            0.0                             0.0
+persistencia_24h      34124                             0                 0                    0                     0                      0                   0                       0                            0.0                             0.0
+persistencia_corte    34124                             0                 0                    0                     0                      0                   0                       0                            0.0                             0.0
+propuesta_sin_bandas  34124                             0                 0                    0                     0                      0                   0                       0                            0.0                             0.0
+techo                 34124                             0                 0                    0                     0                      0                   0                       0                            0.0                             0.0
+
+=== Cierre diario y comparación contra el techo ===
+                      dias_validos  dias_cierre_bajo_50pct  dias_aporte_sobre_techo
+caso                                                                               
+base0                         1422                       0                        0
+base1                         1422                    1422                      109
+base2                         1420                       0                        0
+costo_incurrido               1422                    1382                      194
+persistencia_24h              1422                       0                        0
+persistencia_corte            1406                       0                        0
+propuesta_sin_bandas          1422                       0                        0
+techo                         1422                       0                        0

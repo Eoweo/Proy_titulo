@@ -1,0 +1,221 @@
+documento,cifra,valor_tabla,texto_buscado,origen,coincide
+informe_md,"Tabla 4, fila cierre 40 %",71.063,"| 24 h, cierre 40 % | +76 | +140 | +130 | −59 | +108 | +71 |",resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_docx,"cierre 40 %, techo, 2024",75.8815,+76,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_pdf,"cierre 40 %, techo, 2024",75.8815,+76,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_docx,"cierre 40 %, base2, 2024",139.9714,+140,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_pdf,"cierre 40 %, base2, 2024",139.9714,+140,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_docx,"cierre 40 %, propuesta, 2024",129.7773,+130,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_pdf,"cierre 40 %, propuesta, 2024",129.7773,+130,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_docx,"cierre 40 %, techo, 2025",-59.3703,−59,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_pdf,"cierre 40 %, techo, 2025",-59.3703,−59,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_docx,"cierre 40 %, base2, 2025",107.6253,+108,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_pdf,"cierre 40 %, base2, 2025",107.6253,+108,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_docx,"cierre 40 %, propuesta, 2025",71.063,+71,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_pdf,"cierre 40 %, propuesta, 2025",71.063,+71,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_md,"Tabla 4, fila cierre 30 %",133.1996,"| 24 h, cierre 30 % | +115 | +273 | +249 | −153 | +220 | +133 |",resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_docx,"cierre 30 %, techo, 2024",114.8486,+115,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_pdf,"cierre 30 %, techo, 2024",114.8486,+115,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_docx,"cierre 30 %, base2, 2024",272.7008,+273,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_pdf,"cierre 30 %, base2, 2024",272.7008,+273,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_docx,"cierre 30 %, propuesta, 2024",248.6238,+249,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_pdf,"cierre 30 %, propuesta, 2024",248.6238,+249,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_docx,"cierre 30 %, techo, 2025",-152.8588,−153,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_pdf,"cierre 30 %, techo, 2025",-152.8588,−153,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_docx,"cierre 30 %, base2, 2025",220.4508,+220,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_pdf,"cierre 30 %, base2, 2025",220.4508,+220,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_docx,"cierre 30 %, propuesta, 2025",133.1996,+133,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_pdf,"cierre 30 %, propuesta, 2025",133.1996,+133,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_md,"Tabla 4, fila cierre 20 %",159.6779,"| 24 h, cierre 20 % | +63 | +379 | +341 | −349 | +321 | +160 |",resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_docx,"cierre 20 %, techo, 2024",62.8315,+63,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_pdf,"cierre 20 %, techo, 2024",62.8315,+63,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_docx,"cierre 20 %, base2, 2024",378.7991,+379,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_pdf,"cierre 20 %, base2, 2024",378.7991,+379,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_docx,"cierre 20 %, propuesta, 2024",340.5296,+341,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_pdf,"cierre 20 %, propuesta, 2024",340.5296,+341,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_docx,"cierre 20 %, techo, 2025",-348.7943,−349,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_pdf,"cierre 20 %, techo, 2025",-348.7943,−349,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_docx,"cierre 20 %, base2, 2025",320.6646,+321,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_pdf,"cierre 20 %, base2, 2025",320.6646,+321,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_docx,"cierre 20 %, propuesta, 2025",159.6779,+160,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_pdf,"cierre 20 %, propuesta, 2025",159.6779,+160,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_md,"Tabla 4, fila cierre 10 %",158.6528,"| 24 h, cierre 10 % | −119 | +457 | +400 | −684 | +388 | +159 |",resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_docx,"cierre 10 %, techo, 2024",-118.8521,−119,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_pdf,"cierre 10 %, techo, 2024",-118.8521,−119,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_docx,"cierre 10 %, base2, 2024",457.0168,+457,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_pdf,"cierre 10 %, base2, 2024",457.0168,+457,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_docx,"cierre 10 %, propuesta, 2024",400.4479,+400,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_pdf,"cierre 10 %, propuesta, 2024",400.4479,+400,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_docx,"cierre 10 %, techo, 2025",-683.6973,−684,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_pdf,"cierre 10 %, techo, 2025",-683.6973,−684,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_docx,"cierre 10 %, base2, 2025",388.0561,+388,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_pdf,"cierre 10 %, base2, 2025",388.0561,+388,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_docx,"cierre 10 %, propuesta, 2025",158.6528,+159,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_pdf,"cierre 10 %, propuesta, 2025",158.6528,+159,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_md,"Tabla 4, fila cierre 0 %",154.2559,"| 24 h, cierre 0 % | −309 | +536 | +450 | −1.029 | +457 | +154 |",resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_docx,"cierre 0 %, techo, 2024",-309.1525,−309,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_pdf,"cierre 0 %, techo, 2024",-309.1525,−309,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_docx,"cierre 0 %, base2, 2024",536.1574,+536,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_pdf,"cierre 0 %, base2, 2024",536.1574,+536,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_docx,"cierre 0 %, propuesta, 2024",449.9821,+450,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_pdf,"cierre 0 %, propuesta, 2024",449.9821,+450,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_docx,"cierre 0 %, techo, 2025",-1028.7868,−1.029,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_pdf,"cierre 0 %, techo, 2025",-1028.7868,−1.029,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_docx,"cierre 0 %, base2, 2025",456.9405,+457,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_pdf,"cierre 0 %, base2, 2025",456.9405,+457,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_docx,"cierre 0 %, propuesta, 2025",154.2559,+154,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_pdf,"cierre 0 %, propuesta, 2025",154.2559,+154,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_md,"48 h, sin cierre, techo, 2024",842.1809,+842,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_docx,"48 h, sin cierre, techo, 2024",842.1809,+842,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_pdf,"48 h, sin cierre, techo, 2024",842.1809,+842,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_md,"48 h, sin cierre, base2, 2024",73.9622,+74,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_docx,"48 h, sin cierre, base2, 2024",73.9622,+74,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_pdf,"48 h, sin cierre, base2, 2024",73.9622,+74,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_md,"48 h, sin cierre, propuesta (lab D+1), 2024",361.5633,+362,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_docx,"48 h, sin cierre, propuesta (lab D+1), 2024",361.5633,+362,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_pdf,"48 h, sin cierre, propuesta (lab D+1), 2024",361.5633,+362,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_md,"48 h, sin cierre, propuesta (repite D), 2024",461.05,+461,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_docx,"48 h, sin cierre, propuesta (repite D), 2024",461.05,+461,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_pdf,"48 h, sin cierre, propuesta (repite D), 2024",461.05,+461,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_md,"48 h, sin cierre, techo, 2025",856.5993,+857,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_docx,"48 h, sin cierre, techo, 2025",856.5993,+857,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_pdf,"48 h, sin cierre, techo, 2025",856.5993,+857,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_md,"48 h, sin cierre, base2, 2025",20.7931,+21,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_docx,"48 h, sin cierre, base2, 2025",20.7931,+21,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_pdf,"48 h, sin cierre, base2, 2025",20.7931,+21,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_md,"48 h, sin cierre, propuesta (lab D+1), 2025",183.7304,+184,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_docx,"48 h, sin cierre, propuesta (lab D+1), 2025",183.7304,+184,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_pdf,"48 h, sin cierre, propuesta (lab D+1), 2025",183.7304,+184,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_md,"48 h, sin cierre, propuesta (repite D), 2025",172.2704,+172,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_docx,"48 h, sin cierre, propuesta (repite D), 2025",172.2704,+172,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_pdf,"48 h, sin cierre, propuesta (repite D), 2025",172.2704,+172,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_md,"48 h, cierre 50 % al final, techo, 2024",839.4983,+839,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_docx,"48 h, cierre 50 % al final, techo, 2024",839.4983,+839,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_pdf,"48 h, cierre 50 % al final, techo, 2024",839.4983,+839,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_md,"48 h, cierre 50 % al final, base2, 2024",72.745,+73,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_docx,"48 h, cierre 50 % al final, base2, 2024",72.745,+73,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_pdf,"48 h, cierre 50 % al final, base2, 2024",72.745,+73,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_md,"48 h, cierre 50 % al final, propuesta (lab D+1), 2024",366.2568,+366,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_docx,"48 h, cierre 50 % al final, propuesta (lab D+1), 2024",366.2568,+366,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_pdf,"48 h, cierre 50 % al final, propuesta (lab D+1), 2024",366.2568,+366,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_md,"48 h, cierre 50 % al final, propuesta (repite D), 2024",461.9161,+462,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_docx,"48 h, cierre 50 % al final, propuesta (repite D), 2024",461.9161,+462,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_pdf,"48 h, cierre 50 % al final, propuesta (repite D), 2024",461.9161,+462,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_md,"48 h, cierre 50 % al final, techo, 2025",855.6922,+856,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_docx,"48 h, cierre 50 % al final, techo, 2025",855.6922,+856,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_pdf,"48 h, cierre 50 % al final, techo, 2025",855.6922,+856,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_md,"48 h, cierre 50 % al final, base2, 2025",16.6837,+17,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_docx,"48 h, cierre 50 % al final, base2, 2025",16.6837,+17,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_pdf,"48 h, cierre 50 % al final, base2, 2025",16.6837,+17,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_md,"48 h, cierre 50 % al final, propuesta (lab D+1), 2025",183.9767,+184,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_docx,"48 h, cierre 50 % al final, propuesta (lab D+1), 2025",183.9767,+184,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_pdf,"48 h, cierre 50 % al final, propuesta (lab D+1), 2025",183.9767,+184,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_md,"48 h, cierre 50 % al final, propuesta (repite D), 2025",168.4592,+168,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_docx,"48 h, cierre 50 % al final, propuesta (repite D), 2025",168.4592,+168,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_pdf,"48 h, cierre 50 % al final, propuesta (repite D), 2025",168.4592,+168,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_md,"48 h, sin cierre, descuento 0,95, techo, 2024",812.0095,+812,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_docx,"48 h, sin cierre, descuento 0,95, techo, 2024",812.0095,+812,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_pdf,"48 h, sin cierre, descuento 0,95, techo, 2024",812.0095,+812,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_md,"48 h, sin cierre, descuento 0,95, base2, 2024",230.9449,+231,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_docx,"48 h, sin cierre, descuento 0,95, base2, 2024",230.9449,+231,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_pdf,"48 h, sin cierre, descuento 0,95, base2, 2024",230.9449,+231,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_md,"48 h, sin cierre, descuento 0,95, propuesta (lab D+1), 2024",437.5544,+438,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_docx,"48 h, sin cierre, descuento 0,95, propuesta (lab D+1), 2024",437.5544,+438,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_pdf,"48 h, sin cierre, descuento 0,95, propuesta (lab D+1), 2024",437.5544,+438,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_md,"48 h, sin cierre, descuento 0,95, propuesta (repite D), 2024",449.4823,+449,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_docx,"48 h, sin cierre, descuento 0,95, propuesta (repite D), 2024",449.4823,+449,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_pdf,"48 h, sin cierre, descuento 0,95, propuesta (repite D), 2024",449.4823,+449,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_md,"48 h, sin cierre, descuento 0,95, techo, 2025",825.8337,+826,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_docx,"48 h, sin cierre, descuento 0,95, techo, 2025",825.8337,+826,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_pdf,"48 h, sin cierre, descuento 0,95, techo, 2025",825.8337,+826,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_md,"48 h, sin cierre, descuento 0,95, base2, 2025",191.2598,+191,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_docx,"48 h, sin cierre, descuento 0,95, base2, 2025",191.2598,+191,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_pdf,"48 h, sin cierre, descuento 0,95, base2, 2025",191.2598,+191,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_md,"48 h, sin cierre, descuento 0,95, propuesta (lab D+1), 2025",188.5491,+189,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_docx,"48 h, sin cierre, descuento 0,95, propuesta (lab D+1), 2025",188.5491,+189,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_pdf,"48 h, sin cierre, descuento 0,95, propuesta (lab D+1), 2025",188.5491,+189,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_md,"48 h, sin cierre, descuento 0,95, propuesta (repite D), 2025",160.4805,+160,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_docx,"48 h, sin cierre, descuento 0,95, propuesta (repite D), 2025",160.4805,+160,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_pdf,"48 h, sin cierre, descuento 0,95, propuesta (repite D), 2025",160.4805,+160,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_md,"propuesta 2024, cierre 40 % y 0 %",449.9821,"gana 130 kUSD con un cierre de 40 % y 450 kUSD sin cierre, un 3,5 %",resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_docx,"propuesta 2024, cierre 40 % y 0 %",449.9821,"gana 130 kUSD con un cierre de 40 % y 450 kUSD sin cierre, un 3,5 %",resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_pdf,"propuesta 2024, cierre 40 % y 0 %",449.9821,"gana 130 kUSD con un cierre de 40 % y 450 kUSD sin cierre, un 3,5 %",resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_md,Base 2 sin cierre,536.1574,536 y 457 kUSD sin cierre,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_docx,Base 2 sin cierre,536.1574,536 y 457 kUSD sin cierre,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_pdf,Base 2 sin cierre,536.1574,536 y 457 kUSD sin cierre,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_md,ventaja propuesta menos Base 2 al quitar el cierre,150.6131,de 253 a 167 kUSD en 2024 y de 453 a 151 kUSD en 2025,resultados/2024_2025/sens_cierre_horizonte/propuesta_vs_base2.csv,True
+informe_docx,ventaja propuesta menos Base 2 al quitar el cierre,150.6131,de 253 a 167 kUSD en 2024 y de 453 a 151 kUSD en 2025,resultados/2024_2025/sens_cierre_horizonte/propuesta_vs_base2.csv,True
+informe_pdf,ventaja propuesta menos Base 2 al quitar el cierre,150.6131,de 253 a 167 kUSD en 2024 y de 453 a 151 kUSD en 2025,resultados/2024_2025/sens_cierre_horizonte/propuesta_vs_base2.csv,True
+pptx,ventaja propuesta menos Base 2 al quitar el cierre,150.6131,de 253 a 167 kUSD en 2024 y de 453 a 151 kUSD en 2025,resultados/2024_2025/sens_cierre_horizonte/propuesta_vs_base2.csv,True
+guion_docx,ventaja propuesta menos Base 2 al quitar el cierre,150.6131,de 253 a 167 kUSD en 2024 y de 453 a 151 kUSD en 2025,resultados/2024_2025/sens_cierre_horizonte/propuesta_vs_base2.csv,True
+guion_md,ventaja propuesta menos Base 2 al quitar el cierre,150.6131,de 253 a 167 kUSD en 2024 y de 453 a 151 kUSD en 2025,resultados/2024_2025/sens_cierre_horizonte/propuesta_vs_base2.csv,True
+readme,ventaja (README),150.6131,de 253 a 167 kUSD en 2024 y de 453 a 151 kUSD en 2025,resultados/2024_2025/sens_cierre_horizonte/propuesta_vs_base2.csv,True
+informe_md,techo sin cierre,-1028.7868,"309 kUSD en 2024, un 2,2 %, y 1.029 kUSD en 2025, un 6,8 %",resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_docx,techo sin cierre,-1028.7868,"309 kUSD en 2024, un 2,2 %, y 1.029 kUSD en 2025, un 6,8 %",resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_pdf,techo sin cierre,-1028.7868,"309 kUSD en 2024, un 2,2 %, y 1.029 kUSD en 2025, un 6,8 %",resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_md,techo 48 h,842.1809,842 y 857 kUSD,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_docx,techo 48 h,842.1809,842 y 857 kUSD,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_pdf,techo 48 h,842.1809,842 y 857 kUSD,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+pptx,techo 48 h,842.1809,842 y 857 kUSD,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+guion_md,techo 48 h,842.1809,842 y 857 kUSD,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+pptx,techo sin cierre (notas R8),-1028.7868,quitar el cierre cuesta 309 y 1.029 kUSD,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+guion_md,techo sin cierre (notas R8),-1028.7868,quitar el cierre cuesta 309 y 1.029 kUSD,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_md,propuesta 48 h,172.2704,entre 362 y 461 kUSD en 2024 y entre 172 y 184 kUSD en 2025,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_docx,propuesta 48 h,172.2704,entre 362 y 461 kUSD en 2024 y entre 172 y 184 kUSD en 2025,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_pdf,propuesta 48 h,172.2704,entre 362 y 461 kUSD en 2024 y entre 172 y 184 kUSD en 2025,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+pptx,propuesta 48 h (notas R8),172.2704,entre 172 y 461 kUSD,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+guion_md,propuesta 48 h (notas R8),172.2704,entre 172 y 461 kUSD,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_md,"Base 2 48 h, 2025",20.7931,21 kUSD en 2025,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_docx,"Base 2 48 h, 2025",20.7931,21 kUSD en 2025,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_pdf,"Base 2 48 h, 2025",20.7931,21 kUSD en 2025,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_md,"energía media al cierre, 48 h",76.6508,"con 77 % de la capacidad en promedio, contra 40 % de la propuesta",resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_docx,"energía media al cierre, 48 h",76.6508,"con 77 % de la capacidad en promedio, contra 40 % de la propuesta",resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_pdf,"energía media al cierre, 48 h",76.6508,"con 77 % de la capacidad en promedio, contra 40 % de la propuesta",resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_md,"días Base 2 48 h, 2024",402.0,402 días entre los dos nodos,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_docx,"días Base 2 48 h, 2024",402.0,402 días entre los dos nodos,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_pdf,"días Base 2 48 h, 2024",402.0,402 días entre los dos nodos,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_md,"IC ventaja 48 h, 2025",-145.3036,de −145 a 1.412 kUSD,resultados/2024_2025/sens_cierre_horizonte/propuesta_vs_base2.csv,True
+informe_docx,"IC ventaja 48 h, 2025",-145.3036,de −145 a 1.412 kUSD,resultados/2024_2025/sens_cierre_horizonte/propuesta_vs_base2.csv,True
+informe_pdf,"IC ventaja 48 h, 2025",-145.3036,de −145 a 1.412 kUSD,resultados/2024_2025/sens_cierre_horizonte/propuesta_vs_base2.csv,True
+informe_md,"ventaja media 48 h, 2025",610.5051,unos 610 kUSD,resultados/2024_2025/sens_cierre_horizonte/propuesta_vs_base2.csv,True
+informe_docx,"ventaja media 48 h, 2025",610.5051,unos 610 kUSD,resultados/2024_2025/sens_cierre_horizonte/propuesta_vs_base2.csv,True
+informe_pdf,"ventaja media 48 h, 2025",610.5051,unos 610 kUSD,resultados/2024_2025/sens_cierre_horizonte/propuesta_vs_base2.csv,True
+informe_md,rango de ganancia relativa,3.5429,"entre 1,2 % y 3,5 %",resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_docx,rango de ganancia relativa,3.5429,"entre 1,2 % y 3,5 %",resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_pdf,rango de ganancia relativa,3.5429,"entre 1,2 % y 3,5 %",resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+recomendaciones_md,rango de ganancia relativa,3.5429,"entre 1,2 % y 3,5 %",resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+pptx,rango de ganancia relativa,3.5429,"entre 1,2 % y 3,5 %",resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+guion_docx,rango de ganancia relativa,3.5429,"entre 1,2 % y 3,5 %",resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+guion_md,rango de ganancia relativa,3.5429,"entre 1,2 % y 3,5 %",resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+readme,rango de ganancia relativa,3.5429,"entre 1,2 % y 3,5 %",resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_md,"rango de ganancia relativa, todas las variantes",0.5531,"entre 0,6 % y 3,5 %",resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_docx,"rango de ganancia relativa, todas las variantes",0.5531,"entre 0,6 % y 3,5 %",resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_pdf,"rango de ganancia relativa, todas las variantes",0.5531,"entre 0,6 % y 3,5 %",resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+pptx,ganancia relativa máxima,3.5495,"hasta 3,5 %",resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+guion_docx,ganancia relativa máxima,3.5495,"hasta 3,5 %",resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+guion_md,ganancia relativa máxima,3.5495,"hasta 3,5 %",resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+recomendaciones_md,cierre al final de 48 h,4.6934,menos de 5 kUSD,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+pptx,cierre al final de 48 h,4.6934,menos de 5 kUSD,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+guion_docx,cierre al final de 48 h,4.6934,menos de 5 kUSD,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+guion_md,cierre al final de 48 h,4.6934,menos de 5 kUSD,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+readme,cierre al final de 48 h,4.6934,menos de 5 kUSD,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_md,cierre al final de 48 h,4.6934,menor que 5 kUSD al año,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_docx,cierre al final de 48 h,4.6934,menor que 5 kUSD al año,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_pdf,cierre al final de 48 h,4.6934,menor que 5 kUSD al año,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_md,línea base techo 2024,14372.0569,14.372,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_docx,línea base techo 2024,14372.0569,14.372,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_pdf,línea base techo 2024,14372.0569,14.372,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_md,línea base base2 2024,12760.0018,12.760,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_docx,línea base base2 2024,12760.0018,12.760,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_pdf,línea base base2 2024,12760.0018,12.760,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_md,línea base propuesta 2024,13013.4507,13.013,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_docx,línea base propuesta 2024,13013.4507,13.013,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_pdf,línea base propuesta 2024,13013.4507,13.013,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_md,línea base techo 2025,15137.3477,15.137,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_docx,línea base techo 2025,15137.3477,15.137,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_pdf,línea base techo 2025,15137.3477,15.137,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_md,línea base base2 2025,12395.7986,12.396,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_docx,línea base base2 2025,12395.7986,12.396,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_pdf,línea base base2 2025,12395.7986,12.396,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_md,línea base propuesta 2025,12849.0964,12.849,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_docx,línea base propuesta 2025,12849.0964,12.849,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True
+informe_pdf,línea base propuesta 2025,12849.0964,12.849,resultados/2024_2025/sens_cierre_horizonte/tabla.csv,True

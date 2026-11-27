@@ -1,0 +1,829 @@
+{
+  "formato": 1,
+  "algoritmo": "sha256",
+  "zona_fecha_modificacion": "UTC",
+  "archivos": [
+    {
+      "ruta": ".gitignore",
+      "bytes": 121,
+      "sha256": "d8a50bbe0ca81a93ce7100def7e7d78d20ab1cfecb74170ae1272a5c71a47f34",
+      "fecha_modificacion": "2026-11-16T02:03:28+00:00"
+    },
+    {
+      "ruta": "ESTADO_ENTREGA.md",
+      "bytes": 19415,
+      "sha256": "2f96cfc705be4ea79bef98cf3258359e83e12cf1d648a6c8bc25a3566b836779",
+      "fecha_modificacion": "2026-11-27T16:44:25.265718+00:00"
+    },
+    {
+      "ruta": "LICENCIA_Y_USO.md",
+      "bytes": 1395,
+      "sha256": "285cb8a68cf13b5023c81b9d451c430a0aaa32560cbb09fca5e4d208ca69a1a6",
+      "fecha_modificacion": "2026-11-27T16:31:23.502846+00:00"
+    },
+    {
+      "ruta": "README.md",
+      "bytes": 10609,
+      "sha256": "8d4f272745b06c078e307fcbb18976ae9a7892348ef778201c4f62b57fc50475",
+      "fecha_modificacion": "2026-11-27T16:44:16.962548+00:00"
+    },
+    {
+      "ruta": "datos/06_renovable_esperada_diaria.csv",
+      "bytes": 48283,
+      "sha256": "79036093b3d4a74a1ef924f1ed0dea7f7303562f793dcffb8469a8ea26c3d561",
+      "fecha_modificacion": "2026-11-15T23:25:04+00:00"
+    },
+    {
+      "ruta": "datos/LEEME.md",
+      "bytes": 4372,
+      "sha256": "4fcdcf07ea49b8b9ea628faa798003a3363f5eb809345629e934b7a0bf7cff43",
+      "fecha_modificacion": "2026-11-16T02:08:06+00:00"
+    },
+    {
+      "ruta": "datos/consolidado_2nodos.parquet",
+      "bytes": 2823659,
+      "sha256": "f129dc9eda0fb79b9e91b70c3202399249b15311a86fe326cc76d1508ef1d92c",
+      "fecha_modificacion": "2026-11-15T23:25:04+00:00"
+    },
+    {
+      "ruta": "datos/criterios_criticos_paso10.json",
+      "bytes": 2866,
+      "sha256": "590ada2ba0308f94611292b3f1cdc6f7b8910df4af107dc6fe360f3b1e61fd06",
+      "fecha_modificacion": "2026-11-15T23:25:04+00:00"
+    },
+    {
+      "ruta": "datos/historial_h1_2nodos.parquet",
+      "bytes": 321275,
+      "sha256": "bf6553d2441dcc020eb8970948cd45696b8303a1d06be1f6dcdb14893723fa41",
+      "fecha_modificacion": "2026-11-15T23:24:58+00:00"
+    },
+    {
+      "ruta": "datos/input_backtesting.parquet",
+      "bytes": 3853552,
+      "sha256": "e6fcf831e0b1193079fea4be3a4dfcfd3cf052fba66f27daba2656bfb8452465",
+      "fecha_modificacion": "2026-11-15T23:25:34+00:00"
+    },
+    {
+      "ruta": "datos/metricas_diarias_2024_paso10.csv",
+      "bytes": 721942,
+      "sha256": "45aa2af277644135bd2e48f6c7ca8cdf11b9c9134e79233636267b64174b3db9",
+      "fecha_modificacion": "2026-11-15T23:25:04+00:00"
+    },
+    {
+      "ruta": "datos/pcp_asof_2nodos.parquet",
+      "bytes": 1062164,
+      "sha256": "9298d7e2a232204b24a45d3e21cdceddba6668e7e2666a265bd51843a2075b50",
+      "fecha_modificacion": "2026-11-15T23:24:58+00:00"
+    },
+    {
+      "ruta": "datos/pcp_sistema_horario.csv",
+      "bytes": 2096904,
+      "sha256": "b67d89ae794c39672df0f9e4295da188142d0de98054af399fa6f2b37ce52a2b",
+      "fecha_modificacion": "2026-11-15T23:25:04+00:00"
+    },
+    {
+      "ruta": "datos/perfil_solar_cardones.parquet",
+      "bytes": 2971130,
+      "sha256": "6130e89acaa7a2296981a9768084dd05ad093572f7bbfc21b35debb7d484f857",
+      "fecha_modificacion": "2026-11-15T23:25:04+00:00"
+    },
+    {
+      "ruta": "datos/perfil_solar_crucero.parquet",
+      "bytes": 2971019,
+      "sha256": "7971fb6f8bfe23449805595f8c1060ce87604041e95dd680e5e4a15dc6169c52",
+      "fecha_modificacion": "2026-11-15T23:25:04+00:00"
+    },
+    {
+      "ruta": "datos/proyeccion_servida_2nodos.parquet",
+      "bytes": 106485,
+      "sha256": "2d3b48f060a3f956f593c8f88ef002edfe792a3d486e4c9149d9e36021d51ce8",
+      "fecha_modificacion": "2026-11-15T23:24:58+00:00"
+    },
+    {
+      "ruta": "figuras/01_escalera_2024_2025_2026.png",
+      "bytes": 170456,
+      "sha256": "322b40277f04e2a3cf066bf369a5cba56a011abd9621c187636378554fa7e7fe",
+      "fecha_modificacion": "2026-11-15T23:33:24+00:00"
+    },
+    {
+      "ruta": "figuras/02_propuesta_vs_base2_ic95.png",
+      "bytes": 183386,
+      "sha256": "c1eed656d38d9e375d0fbfb1a84c74a571a49b9d057b50e37c653e71863d2e77",
+      "fecha_modificacion": "2026-11-15T23:33:24+00:00"
+    },
+    {
+      "ruta": "figuras/03_pct_techo_mensual_2024_2026.png",
+      "bytes": 273472,
+      "sha256": "542cc4d1432f5cb0f5c645b2ef1548315c2d17b76ea788f069776ce3f50dda32",
+      "fecha_modificacion": "2026-11-15T23:33:24+00:00"
+    },
+    {
+      "ruta": "figuras/04_acumulado_2026_cardones.png",
+      "bytes": 198940,
+      "sha256": "b400618c6ed013e6c7aafedc44b91bb64116df80039551f841232e1c28cda649",
+      "fecha_modificacion": "2026-11-15T23:33:24+00:00"
+    },
+    {
+      "ruta": "figuras/05_cobertura_datos_2026.png",
+      "bytes": 84288,
+      "sha256": "cc7cced3cac86e8483c4081a7794f26e7fdd03733a4b967fa24ef348325e0b48",
+      "fecha_modificacion": "2026-11-15T23:33:26+00:00"
+    },
+    {
+      "ruta": "figuras/06a_dia_normal_crucero_2025-08-13.png",
+      "bytes": 156772,
+      "sha256": "91ca9fce2d999fe81a9748b311071b1e40ccb2758ab730bcdfeaca17f9fe962d",
+      "fecha_modificacion": "2026-11-15T23:33:26+00:00"
+    },
+    {
+      "ruta": "figuras/06b_dia_critico_cardones_2025-02-25.png",
+      "bytes": 176984,
+      "sha256": "8b3f9f5a70f272728c535a0c8c443bae5d28cdcb4e5a9b45d5afcaa720aec984",
+      "fecha_modificacion": "2026-11-15T23:33:26+00:00"
+    },
+    {
+      "ruta": "figuras/07_sensibilidades.png",
+      "bytes": 249094,
+      "sha256": "a8831a65dca8f22ef178e85e284386250f22fe97086bd1b3b4e9d022e0a7c4f9",
+      "fecha_modificacion": "2026-11-15T23:33:26+00:00"
+    },
+    {
+      "ruta": "figuras/08_flags_calendario_2024_2026.png",
+      "bytes": 75654,
+      "sha256": "6f9a0e758ae4de27bfc172a757b4adf866181e6f83ef8f88a71ed7140c68a0dd",
+      "fecha_modificacion": "2026-11-15T23:33:26+00:00"
+    },
+    {
+      "ruta": "figuras/09_flags_desempeno.png",
+      "bytes": 199850,
+      "sha256": "99efd2067ddd39bd0241aebd7179eee828b4fca3775b6acba4cfb4be40c9d300",
+      "fecha_modificacion": "2026-11-15T23:33:26+00:00"
+    },
+    {
+      "ruta": "figuras/10_flags_valor_perdido.png",
+      "bytes": 116876,
+      "sha256": "3cfbd9df744d2fe7573741cb54267956982492d5acdc8632bf56f22a02cc877a",
+      "fecha_modificacion": "2026-11-15T23:33:26+00:00"
+    },
+    {
+      "ruta": "figuras/11_sens_cierre_horizonte.png",
+      "bytes": 211704,
+      "sha256": "1d5097eb96345ed0a2d33887c3c28898b3c4a047aefc6cf2da492c4db33a01d6",
+      "fecha_modificacion": "2026-11-17T01:20:04+00:00"
+    },
+    {
+      "ruta": "figuras/equipo/aporte_economico_2024.png",
+      "bytes": 120525,
+      "sha256": "41f8ef8b77fc8155cf198eebe6a279df46fd97fe028b5364b5b3c3397747c7ed",
+      "fecha_modificacion": "2026-11-15T23:25:34+00:00"
+    },
+    {
+      "ruta": "figuras/equipo/resultado_mensual_2025.png",
+      "bytes": 86914,
+      "sha256": "4578db2117ae5e7c873881b6e89171f84e7bcda00a08691318436df7f2c19ed9",
+      "fecha_modificacion": "2026-11-15T23:25:34+00:00"
+    },
+    {
+      "ruta": "figuras/equipo/sensibilidad_capacidad_2024.png",
+      "bytes": 135521,
+      "sha256": "8c1402a648f892d3ac807e67301336c5e760af5c54cc0df8cbfbbbfe02f034ba",
+      "fecha_modificacion": "2026-11-15T23:25:34+00:00"
+    },
+    {
+      "ruta": "figuras/equipo/sensibilidad_error_2024_2025.png",
+      "bytes": 151946,
+      "sha256": "b1c4ca3b51e96eb82b850e044ba7d68164a3b48544467e295cd0ec562f11388d",
+      "fecha_modificacion": "2026-11-15T23:25:34+00:00"
+    },
+    {
+      "ruta": "figuras/equipo/validacion_2025_captura_techo.png",
+      "bytes": 88860,
+      "sha256": "80783b2a88861be27661b9cae04c8e4aa697042394d169446b96634142ab9c0f",
+      "fecha_modificacion": "2026-11-15T23:25:34+00:00"
+    },
+    {
+      "ruta": "requirements.txt",
+      "bytes": 141,
+      "sha256": "7fd0f4e6ed2c749d6b3a30c51b5ad6b8f0ce7bd34566447adef81c33103e8234",
+      "fecha_modificacion": "2026-11-16T02:03:28+00:00"
+    },
+    {
+      "ruta": "resultados/2024_2025/README.md",
+      "bytes": 7422,
+      "sha256": "cd867852184ad63df2ac70cc95df462faf24defe9d4d9525915919621b9fc213",
+      "fecha_modificacion": "2026-11-27T16:31:23.503965+00:00"
+    },
+    {
+      "ruta": "resultados/2024_2025/comparacion_casos_base/aporte_mensual_kusd.csv",
+      "bytes": 2921,
+      "sha256": "8d100730207ed334ff42c5b43714a04797772083016a597b4a6635f9819d994a",
+      "fecha_modificacion": "2026-11-15T23:25:34+00:00"
+    },
+    {
+      "ruta": "resultados/2024_2025/comparacion_casos_base/escalera.png",
+      "bytes": 134392,
+      "sha256": "b5ab3f01590d711de7ab8010a9887e5567755b42ed08386af7f659176664ef96",
+      "fecha_modificacion": "2026-11-15T23:25:34+00:00"
+    },
+    {
+      "ruta": "resultados/2024_2025/comparacion_casos_base/escalera_2024_CARDONES______220.csv",
+      "bytes": 580,
+      "sha256": "9833a4b1dab5ec4108273aa61905c464424fd3a40ed7b43b5392a35564cdeb5f",
+      "fecha_modificacion": "2026-11-15T23:25:34+00:00"
+    },
+    {
+      "ruta": "resultados/2024_2025/comparacion_casos_base/escalera_2024_CRUCERO_______220.csv",
+      "bytes": 576,
+      "sha256": "4095aef1977cf476618caefb89138080c9f56c9c8b433bd3fba9759aeeee0db8",
+      "fecha_modificacion": "2026-11-15T23:25:34+00:00"
+    },
+    {
+      "ruta": "resultados/2024_2025/comparacion_casos_base/escalera_2024_TOTAL.csv",
+      "bytes": 584,
+      "sha256": "aef411f847e7f491ab6869cb928e5954946f9f3ec4ca93ac54ee26673179e719",
+      "fecha_modificacion": "2026-11-15T23:25:34+00:00"
+    },
+    {
+      "ruta": "resultados/2024_2025/comparacion_casos_base/escalera_2025_CARDONES______220.csv",
+      "bytes": 582,
+      "sha256": "2f528e1d95c6b0bebdb36d143f874daef0d36d919660fe311759b3606fa6848e",
+      "fecha_modificacion": "2026-11-15T23:25:34+00:00"
+    },
+    {
+      "ruta": "resultados/2024_2025/comparacion_casos_base/escalera_2025_CRUCERO_______220.csv",
+      "bytes": 583,
+      "sha256": "14cc16f8f4fe5c2e23d7c59bfff059e82e3405ffb3e25ce6374bcfb2c6968154",
+      "fecha_modificacion": "2026-11-15T23:25:34+00:00"
+    },
+    {
+      "ruta": "resultados/2024_2025/comparacion_casos_base/escalera_2025_TOTAL.csv",
+      "bytes": 587,
+      "sha256": "517f1d5c771e9de38c990f5fb7408f0ac3c65297703e20f8e7ac4bfe29eb0985",
+      "fecha_modificacion": "2026-11-15T23:25:34+00:00"
+    },
+    {
+      "ruta": "resultados/2024_2025/comparacion_casos_base/pares_2024_CARDONES______220.csv",
+      "bytes": 740,
+      "sha256": "243113e64a6f375d0871c04ae498b0ecaec11e0ecea64d5f689a73f84e29372d",
+      "fecha_modificacion": "2026-11-15T23:25:34+00:00"
+    },
+    {
+      "ruta": "resultados/2024_2025/comparacion_casos_base/pares_2024_CRUCERO_______220.csv",
+      "bytes": 733,
+      "sha256": "963b01454266ef5f9601c62627228cf00076ff027222d8eda332bc5c5967965d",
+      "fecha_modificacion": "2026-11-15T23:25:34+00:00"
+    },
+    {
+      "ruta": "resultados/2024_2025/comparacion_casos_base/pares_2024_TOTAL.csv",
+      "bytes": 743,
+      "sha256": "a90dbc4c6e0c87fcaea6907a3c0e2db891530d5e81d56d2e93be134492a75ff8",
+      "fecha_modificacion": "2026-11-15T23:25:34+00:00"
+    },
+    {
+      "ruta": "resultados/2024_2025/comparacion_casos_base/pares_2025_CARDONES______220.csv",
+      "bytes": 755,
+      "sha256": "b59186b50149ee5741f729e5a683b862569bf60e3d37ba797b8f84cadc019b06",
+      "fecha_modificacion": "2026-11-15T23:25:34+00:00"
+    },
+    {
+      "ruta": "resultados/2024_2025/comparacion_casos_base/pares_2025_CRUCERO_______220.csv",
+      "bytes": 735,
+      "sha256": "18d9561ce87157b2eca216c4a6ea605b43a22bc0e3e57307cd084c6eadf13a14",
+      "fecha_modificacion": "2026-11-15T23:25:34+00:00"
+    },
+    {
+      "ruta": "resultados/2024_2025/comparacion_casos_base/pares_2025_TOTAL.csv",
+      "bytes": 753,
+      "sha256": "a68f9b9f2e41e9c678817f1434ad929cd55b514646016a80ad0dc5c2f4d93463",
+      "fecha_modificacion": "2026-11-15T23:25:34+00:00"
+    },
+    {
+      "ruta": "resultados/2024_2025/comparacion_casos_base/pct_techo_mensual.csv",
+      "bytes": 2205,
+      "sha256": "adf1b5a5573084d0092f59b54a36d4cb39002be0f901018cdf6e02e2b3896e37",
+      "fecha_modificacion": "2026-11-15T23:25:34+00:00"
+    },
+    {
+      "ruta": "resultados/2024_2025/comparacion_casos_base/pct_techo_mensual.png",
+      "bytes": 195284,
+      "sha256": "0d43362e816ddba056f034e563febf3429903d6483919391d413b3a6f857dfc2",
+      "fecha_modificacion": "2026-11-15T23:25:34+00:00"
+    },
+    {
+      "ruta": "resultados/2024_2025/comparacion_techo/captura_congestion.csv",
+      "bytes": 333,
+      "sha256": "f899c9fa53259fc0f2046bbeacfe03b14c4b261d5348917d998df406122ce3bc",
+      "fecha_modificacion": "2026-11-15T23:25:34+00:00"
+    },
+    {
+      "ruta": "resultados/2024_2025/comparacion_techo/captura_por_error.csv",
+      "bytes": 1085,
+      "sha256": "4905f8f0d4cfb35df6cff1b50295ec9cc23ce6a0a3ed33a7cb2be7c9b478a495",
+      "fecha_modificacion": "2026-11-15T23:25:34+00:00"
+    },
+    {
+      "ruta": "resultados/2024_2025/comparacion_techo/captura_por_error.png",
+      "bytes": 84250,
+      "sha256": "8ba5625a0d39574ece4997d71c3113e0297f05c3a27cb61fe48df5ff0a43b21d",
+      "fecha_modificacion": "2026-11-15T23:25:34+00:00"
+    },
+    {
+      "ruta": "resultados/2024_2025/comparacion_techo/captura_techo.csv",
+      "bytes": 1727,
+      "sha256": "05b92c8bf1a842a26fbb17d4bfbf73f361623590a3b3ee9db38e6a4983650b29",
+      "fecha_modificacion": "2026-11-15T23:25:34+00:00"
+    },
+    {
+      "ruta": "resultados/2024_2025/comparacion_techo/peores_dias_propuesta.csv",
+      "bytes": 1084,
+      "sha256": "eb165163362b71b7cc3bdb79c39e14cecdc6612ded5a1195e9a4918474e6a6fc",
+      "fecha_modificacion": "2026-11-15T23:25:34+00:00"
+    },
+    {
+      "ruta": "resultados/2024_2025/comparacion_techo/valor_perdido_por_hora.csv",
+      "bytes": 1015,
+      "sha256": "091c50eb0a782783546bc96c8050599de72c18ff5a790022c05a898f03779ff3",
+      "fecha_modificacion": "2026-11-15T23:25:34+00:00"
+    },
+    {
+      "ruta": "resultados/2024_2025/comparacion_techo/valor_perdido_por_hora.png",
+      "bytes": 55977,
+      "sha256": "20f06f68150a0fb4318d2fd83c90394ea27707a1cb081af51cb04a9a51c5c45d",
+      "fecha_modificacion": "2026-11-15T23:25:34+00:00"
+    },
+    {
+      "ruta": "resultados/2024_2025/resumen_resultados_2024_2025.csv",
+      "bytes": 692,
+      "sha256": "56d4ebaa193583fb318507d8321dce0f9d58e7c68d01075d40386f7b1bc9077f",
+      "fecha_modificacion": "2026-11-15T23:25:34+00:00"
+    },
+    {
+      "ruta": "resultados/2024_2025/sens_21_error_prediccion/captura_vs_error.png",
+      "bytes": 77879,
+      "sha256": "f15173b1fbd0c21a0cffea2e32d50e4b9259ee9074015552df105679e0633a77",
+      "fecha_modificacion": "2026-11-15T23:25:34+00:00"
+    },
+    {
+      "ruta": "resultados/2024_2025/sens_21_error_prediccion/diario.parquet",
+      "bytes": 250209,
+      "sha256": "b94511e6354c87870f5abbba59c3f98a99566fbbcd5c52c8e41d1d75afe831ab",
+      "fecha_modificacion": "2026-11-15T23:25:34+00:00"
+    },
+    {
+      "ruta": "resultados/2024_2025/sens_21_error_prediccion/tabla.csv",
+      "bytes": 1989,
+      "sha256": "c46c8f846dd2abeb7532d35e7247b0cb62f52c9d1940b25882a7506fb644c84a",
+      "fecha_modificacion": "2026-11-15T23:25:34+00:00"
+    },
+    {
+      "ruta": "resultados/2024_2025/sens_22_capacidad/diario.parquet",
+      "bytes": 706685,
+      "sha256": "a11052fceced2d855bbc3fb33d45e58e9eefd6fba433df8fc04b449d8ef88896",
+      "fecha_modificacion": "2026-11-15T23:25:34+00:00"
+    },
+    {
+      "ruta": "resultados/2024_2025/sens_22_capacidad/tabla.csv",
+      "bytes": 3685,
+      "sha256": "477cb8833e776456d77e4a71a00a09733617df793d2ee63a6c032799f0331577",
+      "fecha_modificacion": "2026-11-15T23:25:34+00:00"
+    },
+    {
+      "ruta": "resultados/2024_2025/sens_23_eficiencia/diario.parquet",
+      "bytes": 648280,
+      "sha256": "b8ec34d084aa018efed4e33217826d7315e4d6902237f641872b507fb58aac99",
+      "fecha_modificacion": "2026-11-15T23:25:34+00:00"
+    },
+    {
+      "ruta": "resultados/2024_2025/sens_23_eficiencia/tabla.csv",
+      "bytes": 3741,
+      "sha256": "5c32c1da206e57d76d85aa9e190c0a7e151b09c2a8206dbff00fd9ba5c1b21de",
+      "fecha_modificacion": "2026-11-15T23:25:34+00:00"
+    },
+    {
+      "ruta": "resultados/2024_2025/sens_cierre_horizonte/diario.csv",
+      "bytes": 5824926,
+      "sha256": "ac6ac710412c8d9d5c83bc68552118beb619b3b6bceaafecd5e9ac3d203f0804",
+      "fecha_modificacion": "2026-11-17T01:20:04+00:00"
+    },
+    {
+      "ruta": "resultados/2024_2025/sens_cierre_horizonte/propuesta_vs_base2.csv",
+      "bytes": 3054,
+      "sha256": "9a993475e3bbe7ce1eaa7be457208b32919aedfac9e8495dbd0406116da04f61",
+      "fecha_modificacion": "2026-11-17T01:20:04+00:00"
+    },
+    {
+      "ruta": "resultados/2024_2025/sens_cierre_horizonte/tabla.csv",
+      "bytes": 10722,
+      "sha256": "68147aaccafdbdf53cdbd90fbb45cd1d5eaaff4bd5b2ff76adc0534fd3ef744a",
+      "fecha_modificacion": "2026-11-17T01:20:04+00:00"
+    },
+    {
+      "ruta": "resultados/2024_2025/sens_costo_descarga/diario.parquet",
+      "bytes": 289960,
+      "sha256": "6b965b18a7142d4877621954023068af300623b91d5568e8695aa08974d56514",
+      "fecha_modificacion": "2026-11-15T23:25:34+00:00"
+    },
+    {
+      "ruta": "resultados/2024_2025/sens_costo_descarga/tabla.csv",
+      "bytes": 4114,
+      "sha256": "071caf1114f4d8f916b88019db4405e3796b160ef0ce713fa48d657f16e608da",
+      "fecha_modificacion": "2026-11-15T23:25:34+00:00"
+    },
+    {
+      "ruta": "resultados/2024_2025/sens_modelos_pronostico/diario.parquet",
+      "bytes": 282432,
+      "sha256": "1dd7773be2ce19bcacc5deac1a35a921a54f1db41463b3b9c92e25ab9c2e35d3",
+      "fecha_modificacion": "2026-11-15T23:25:34+00:00"
+    },
+    {
+      "ruta": "resultados/2024_2025/sens_modelos_pronostico/tabla.csv",
+      "bytes": 1971,
+      "sha256": "a7cd905e933289ee5c4f82f575446382d01b60b85e20c156de321ddfc1af15dc",
+      "fecha_modificacion": "2026-11-15T23:25:34+00:00"
+    },
+    {
+      "ruta": "resultados/2024_2025/sin_bandas/backtesting_diario.parquet",
+      "bytes": 361700,
+      "sha256": "cd7fa61e81ecf69da1e296e389da989e7c013cae83c9dc538502796ab04fb4d1",
+      "fecha_modificacion": "2026-11-15T23:25:34+00:00"
+    },
+    {
+      "ruta": "resultados/2024_2025/sin_bandas/backtesting_horario.parquet",
+      "bytes": 2562135,
+      "sha256": "44013906c34c7a1f2d48d5c9fe7cf8186f761dd09754038251ac175d3573a5c4",
+      "fecha_modificacion": "2026-11-15T23:25:34+00:00"
+    },
+    {
+      "ruta": "resultados/2024_2025/sin_bandas/parametros_elegidos.json",
+      "bytes": 82,
+      "sha256": "11c2d24d0a55255920e5f819ab455abd6142e892a7e32b2732af338f30a4d727",
+      "fecha_modificacion": "2026-11-15T23:25:34+00:00"
+    },
+    {
+      "ruta": "resultados/2026/backtesting_diario.parquet",
+      "bytes": 198454,
+      "sha256": "8791c1971f62245f253d1d5cc96e19313123571720eb54496f92d8c7e21c5a37",
+      "fecha_modificacion": "2026-11-15T23:28:02+00:00"
+    },
+    {
+      "ruta": "resultados/2026/backtesting_horario.parquet",
+      "bytes": 1440287,
+      "sha256": "bf040c8ba9610c8daba28660cf98746466fe74356029a409a183f6fc7a698a29",
+      "fecha_modificacion": "2026-11-15T23:28:02+00:00"
+    },
+    {
+      "ruta": "resultados/2026/cobertura_2026.csv",
+      "bytes": 1486,
+      "sha256": "f6a7b0ff22874b10b4c81f2c14fffad2b0578b34c624694154d643b389b6c5d4",
+      "fecha_modificacion": "2026-11-15T23:27:16+00:00"
+    },
+    {
+      "ruta": "resultados/2026/control_insumo_2025.csv",
+      "bytes": 233,
+      "sha256": "16d0df2e560b287046a2847d223c965819bff835416ea2d4f581112ba621ad9e",
+      "fecha_modificacion": "2026-11-15T23:27:16+00:00"
+    },
+    {
+      "ruta": "resultados/2026/escalera_2026.csv",
+      "bytes": 4171,
+      "sha256": "60f87517a8964a74174dbe24ac083ea5ef4a8201844058924ca52d53ec7266a7",
+      "fecha_modificacion": "2026-11-15T23:28:02+00:00"
+    },
+    {
+      "ruta": "resultados/2026/input_2026.parquet",
+      "bytes": 1105595,
+      "sha256": "97ca9a47fe9135e1acffd6be337fc691a7f474487a993f62107fad5612fa3a71",
+      "fecha_modificacion": "2026-11-15T23:27:16+00:00"
+    },
+    {
+      "ruta": "resultados/2026/mae_fuentes_2026.csv",
+      "bytes": 760,
+      "sha256": "4efb302750118ef88445677fac97580c85a18e5dc241e73aef6a4828a84f98d6",
+      "fecha_modificacion": "2026-11-15T23:28:02+00:00"
+    },
+    {
+      "ruta": "resultados/2026/mensual_2026.csv",
+      "bytes": 9823,
+      "sha256": "fb8d8507ab63011c7eaf8991ffec0c901386358f8079d52ec7b419ea6b718f7b",
+      "fecha_modificacion": "2026-11-15T23:28:02+00:00"
+    },
+    {
+      "ruta": "resultados/2026/pares_2026.csv",
+      "bytes": 1180,
+      "sha256": "5e6dee60ace19724c34d51f3ec5aa71972e17e29a282e72bc70f0fa4900c44e8",
+      "fecha_modificacion": "2026-11-15T23:28:02+00:00"
+    },
+    {
+      "ruta": "resultados/2026/puente_sep_dic_2025.csv",
+      "bytes": 1577,
+      "sha256": "0de94c8780d2d98f063846a8d20c1cc7d289aa2e5c713dd8cbf51fab512121e1",
+      "fecha_modificacion": "2026-11-15T23:28:02+00:00"
+    },
+    {
+      "ruta": "resultados/2026/puente_sep_dic_2025_pares.csv",
+      "bytes": 1027,
+      "sha256": "1a22ed09cceab67b7367c5598747e6577e9a9caf7a6d2c8a6dae136c5a50b879",
+      "fecha_modificacion": "2026-11-15T23:28:02+00:00"
+    },
+    {
+      "ruta": "resultados/2026/resumen_2026.json",
+      "bytes": 335,
+      "sha256": "bc66f9cedb15d85744cbc46e5408f58e810273946fdf54adf5a12692db554160",
+      "fecha_modificacion": "2026-11-15T23:28:02+00:00"
+    },
+    {
+      "ruta": "resultados/2026/verificacion_fisica_2026.txt",
+      "bytes": 1643,
+      "sha256": "93c2d841600ae665856310e0be52e2ed61b9151377f2dfcde496b9fd115c8314",
+      "fecha_modificacion": "2026-11-15T23:34:32+00:00"
+    },
+    {
+      "ruta": "resultados/consolidado/pct_techo_mensual_2024_2026.csv",
+      "bytes": 1198,
+      "sha256": "267f3e235248056c9eed356218d6e1377cf365f37963660e50988dae19ee74c8",
+      "fecha_modificacion": "2026-11-15T23:33:24+00:00"
+    },
+    {
+      "ruta": "resultados/consolidado/propuesta_vs_base2_2024_2026.csv",
+      "bytes": 688,
+      "sha256": "dde62978b3775e7ec6d7552ba8eea08665fc6d8d78ed36f9094dcbbb3497e26b",
+      "fecha_modificacion": "2026-11-15T23:33:24+00:00"
+    },
+    {
+      "ruta": "resultados/consolidado/sensibilidades_2024_2025.csv",
+      "bytes": 7293,
+      "sha256": "4a260584d86b68569da2d5afd65a698dd7ad4c7977d833a723965a588e4665f2",
+      "fecha_modificacion": "2026-11-15T23:33:24+00:00"
+    },
+    {
+      "ruta": "resultados/consolidado/tabla_principal_2024_2026.csv",
+      "bytes": 2141,
+      "sha256": "43764b4c87d7a7b985157a617a8d8652d77a1dd003bad7c504d068f9e35e91f3",
+      "fecha_modificacion": "2026-11-15T23:33:24+00:00"
+    },
+    {
+      "ruta": "resultados/flags/alertas_diarias.csv",
+      "bytes": 372802,
+      "sha256": "1aaeebc150d066d4f33e517f6c7ed5c54616816cdf1a013c65a62e02d487b9cb",
+      "fecha_modificacion": "2026-11-15T23:32:56+00:00"
+    },
+    {
+      "ruta": "resultados/flags/desempeno_por_anio.csv",
+      "bytes": 1351,
+      "sha256": "23fb80978c3ef532496fc20d00fbb790a9f6a1d0d52c5dd91778941d5651ca81",
+      "fecha_modificacion": "2026-11-15T23:32:56+00:00"
+    },
+    {
+      "ruta": "resultados/flags/desempeno_resumen.csv",
+      "bytes": 902,
+      "sha256": "142860f5c7fa283820973373b72c38e0129907cb35e62edd5e2ca831c7bbea21",
+      "fecha_modificacion": "2026-11-15T23:32:56+00:00"
+    },
+    {
+      "ruta": "resultados/flags/modelo_flags.json",
+      "bytes": 2623,
+      "sha256": "40b8250acc76da51978d5422b485e0a29135d367280d1d72878d8ef1367ac1ef",
+      "fecha_modificacion": "2026-11-15T23:32:56+00:00"
+    },
+    {
+      "ruta": "resultados/flags/poder_de_cada_senal.csv",
+      "bytes": 1764,
+      "sha256": "68b6e33e662fe961b0419eab9b9587059751711bb0c0ed9bf3b4ff2ea046fcad",
+      "fecha_modificacion": "2026-11-15T23:32:56+00:00"
+    },
+    {
+      "ruta": "resultados/flags/senales_diarias.parquet",
+      "bytes": 491851,
+      "sha256": "c754ec4b9794c7d0359f7a725c3dea065349f27f7b8c317cc32696786d04f36d",
+      "fecha_modificacion": "2026-11-15T23:32:56+00:00"
+    },
+    {
+      "ruta": "resultados/flags/valor_por_nivel.csv",
+      "bytes": 1252,
+      "sha256": "5bb1d5a49563c8841a13fff0316cf8727e5fc599aa3664af8e574717c4d1ce5f",
+      "fecha_modificacion": "2026-11-15T23:32:56+00:00"
+    },
+    {
+      "ruta": "resultados/verificacion/comprobacion_entrega_csv.csv",
+      "bytes": 7271,
+      "sha256": "82e6107a4e37fc0733f3a20f1d960136d700dece628b9fb1fb514fa01fdfb93c",
+      "fecha_modificacion": "2026-11-16T02:16:12+00:00"
+    },
+    {
+      "ruta": "resultados/verificacion/estado_presentacion_v02.md",
+      "bytes": 16037,
+      "sha256": "e5a81eff8e49a536b64313f996938b8d3c53c9452509c9443358eadb4770c29e",
+      "fecha_modificacion": "2026-11-16T01:47:48+00:00"
+    },
+    {
+      "ruta": "resultados/verificacion/presentacion_v02_area_figuras.csv",
+      "bytes": 2013,
+      "sha256": "cda4db6345f3646005f6697c61be523a733f40525617e2ecaf97d09fb960f68d",
+      "fecha_modificacion": "2026-11-16T01:42:18+00:00"
+    },
+    {
+      "ruta": "resultados/verificacion/pruebas_flags_resumen.md",
+      "bytes": 921,
+      "sha256": "bb48f737e07cb05f8aca3e61c47a0c9347a0ceb6db341f1a4fd5030524f34b16",
+      "fecha_modificacion": "2026-11-16T00:02:20+00:00"
+    },
+    {
+      "ruta": "resultados/verificacion/reproduccion_2024_2025.md",
+      "bytes": 35765,
+      "sha256": "b41adef29212e420b1a732158fe6eb35d21173c5d340e7b14456c365eb817432",
+      "fecha_modificacion": "2026-11-16T02:04:48+00:00"
+    },
+    {
+      "ruta": "resultados/verificacion/validacion_ajuste_2026-11-16.csv",
+      "bytes": 28274,
+      "sha256": "0788648e3c7a45d56da897552f597a27788f314f5f83645af687ecb758e01f0a",
+      "fecha_modificacion": "2026-11-17T02:02:24+00:00"
+    },
+    {
+      "ruta": "resultados/verificacion/validacion_cifras_documentos.csv",
+      "bytes": 229180,
+      "sha256": "87fe5d3232aae598b1306f3e3fdeb90cd15a7fc7126ab1e8c1a22d1efba04e7c",
+      "fecha_modificacion": "2026-11-16T00:24:16+00:00"
+    },
+    {
+      "ruta": "resultados/verificacion/validacion_presentacion_v02_cifras.csv",
+      "bytes": 53611,
+      "sha256": "f535e3dbcf6aaf6b4f74f49d6795d579a921410f95a12f62a3586c4e2cc1211f",
+      "fecha_modificacion": "2026-11-16T01:42:18+00:00"
+    },
+    {
+      "ruta": "resultados/verificacion/verificacion_ajuste_2026-11-16.md",
+      "bytes": 3262,
+      "sha256": "9b948434d1ad72c7c6397f29f2ee5325db7af9132061993601e6d35f04c6f51f",
+      "fecha_modificacion": "2026-11-17T02:02:32+00:00"
+    },
+    {
+      "ruta": "resultados/verificacion/verificacion_fisica_2024_2025.txt",
+      "bytes": 3449,
+      "sha256": "4ffdbf14daafeebd3a8045fb9abed2a25fbdca496cba4012aa91cec077df9ca0",
+      "fecha_modificacion": "2026-11-15T23:25:34+00:00"
+    },
+    {
+      "ruta": "resultados/verificacion/verificacion_fisica_2026.txt",
+      "bytes": 1643,
+      "sha256": "93c2d841600ae665856310e0be52e2ed61b9151377f2dfcde496b9fd115c8314",
+      "fecha_modificacion": "2026-11-15T23:34:32+00:00"
+    },
+    {
+      "ruta": "src/cierre/construir_documentos.py",
+      "bytes": 4844,
+      "sha256": "d615ac21e34e36d519462fab2dd51ad507b308f447d3b84b7419928507e8c993",
+      "fecha_modificacion": "2026-11-27T16:29:56.628686+00:00"
+    },
+    {
+      "ruta": "src/cierre/flags_dias_criticos.py",
+      "bytes": 21716,
+      "sha256": "09de7785148aa571b63c94f1c2b74c32706b67622aea8c946b53330676f3af27",
+      "fecha_modificacion": "2026-11-27T16:29:56.628372+00:00"
+    },
+    {
+      "ruta": "src/cierre/generar_manifiesto.py",
+      "bytes": 2507,
+      "sha256": "44b5cef8dcf595af5197bb31bdcc9a52956a14746d687323440fe70ef95f7ea0",
+      "fecha_modificacion": "2026-11-27T16:29:56.628914+00:00"
+    },
+    {
+      "ruta": "src/cierre/paso_23_extraer_insumos.py",
+      "bytes": 3773,
+      "sha256": "c0ef5c4250e6143917c00e4065d6c13c38069c7705925bc21676af9433620da3",
+      "fecha_modificacion": "2026-11-27T16:29:56.626199+00:00"
+    },
+    {
+      "ruta": "src/cierre/paso_24_backtesting_2026.py",
+      "bytes": 16951,
+      "sha256": "7950c95a909e8a5711a00df65867bad64ada00616359a230992905e0856da586",
+      "fecha_modificacion": "2026-11-27T16:29:56.626463+00:00"
+    },
+    {
+      "ruta": "src/cierre/paso_24b_verificar_fisica_2026.py",
+      "bytes": 2445,
+      "sha256": "2dadf192eb569362fafe994749c1e7cb05cd80aa69ec270bdb225d5f3af1ad3c",
+      "fecha_modificacion": "2026-11-27T16:29:56.626866+00:00"
+    },
+    {
+      "ruta": "src/cierre/paso_26_consolidar_y_figuras.py",
+      "bytes": 23474,
+      "sha256": "028fd1ba30217680352ba92f12310252cd5d730726d1c115e1a90aa6fa2b3b65",
+      "fecha_modificacion": "2026-11-27T16:29:56.627257+00:00"
+    },
+    {
+      "ruta": "src/motor/armar_input.py",
+      "bytes": 14160,
+      "sha256": "42a30cbd3790c179aec7fd856a7eaad351bb7840024f463502b524e81aee5586",
+      "fecha_modificacion": "2026-11-27T16:29:56.625183+00:00"
+    },
+    {
+      "ruta": "src/motor/backtesting_con_bandas.py",
+      "bytes": 14290,
+      "sha256": "0068d91a21718c63539f1acee85ca021612baa24fd2bd6b509797c4c48658094",
+      "fecha_modificacion": "2026-11-27T16:29:56.618963+00:00"
+    },
+    {
+      "ruta": "src/motor/backtesting_sin_bandas.py",
+      "bytes": 29129,
+      "sha256": "fc1e57c13945e61d4fb77c75c11217bdbacc0abbf43d61a8ca485a19dc6c0b9a",
+      "fecha_modificacion": "2026-11-27T16:29:56.618198+00:00"
+    },
+    {
+      "ruta": "src/motor/comparacion_casos_base.py",
+      "bytes": 11232,
+      "sha256": "18f14a3691d8d4249597021a00beaa55fa0d521e9d3623e044cbbdebc6f1434a",
+      "fecha_modificacion": "2026-11-27T16:29:56.619632+00:00"
+    },
+    {
+      "ruta": "src/motor/comparacion_techo.py",
+      "bytes": 11102,
+      "sha256": "266a67876579dde927c9d1653d10f430de24b3ef592519adfc10d65b2bd4e129",
+      "fecha_modificacion": "2026-11-27T16:29:56.620261+00:00"
+    },
+    {
+      "ruta": "src/motor/descargar_pcp_gap.py",
+      "bytes": 12066,
+      "sha256": "36d6032cba6a51f66b804af0bedc556427d14f5beedfad79fa559fe6a480544c",
+      "fecha_modificacion": "2026-11-27T16:30:13.771011+00:00"
+    },
+    {
+      "ruta": "src/motor/diagnostico_pcp.py",
+      "bytes": 5990,
+      "sha256": "e3e35ff0714784892630fe04add98e7b840a58701f89cf80744a629f9944a8f5",
+      "fecha_modificacion": "2026-11-27T16:29:56.623874+00:00"
+    },
+    {
+      "ruta": "src/motor/modelo_BESS/ejemplo_semana.py",
+      "bytes": 5329,
+      "sha256": "819b1ae7cd4fef946a179ce7692cbbcc936d0c173e2578161eb010189cb54258",
+      "fecha_modificacion": "2026-11-16T02:03:28+00:00"
+    },
+    {
+      "ruta": "src/motor/modelo_BESS/ejemplo_un_dia.py",
+      "bytes": 3728,
+      "sha256": "bab084fe573f1b4dac6e4ad43bb6a612938ad3846e585c2de1d5693219f71093",
+      "fecha_modificacion": "2026-11-16T02:03:28+00:00"
+    },
+    {
+      "ruta": "src/motor/sens_21_error_prediccion.py",
+      "bytes": 5505,
+      "sha256": "5a4f539115ffcd48ca3e1cd65523a2cec5226169c09b547d7aac196d7911424f",
+      "fecha_modificacion": "2026-11-27T16:29:56.620643+00:00"
+    },
+    {
+      "ruta": "src/motor/sens_22_capacidad.py",
+      "bytes": 4214,
+      "sha256": "2b9288cb1d9d8c069031081f619ade6447d9fe246cc27f804ed89dcb9f993d66",
+      "fecha_modificacion": "2026-11-27T16:29:56.621081+00:00"
+    },
+    {
+      "ruta": "src/motor/sens_23_eficiencia.py",
+      "bytes": 3731,
+      "sha256": "a57b935d273f88e46cb5dcb08492b88f012240104382ba2d301a5efccdd5dc9c",
+      "fecha_modificacion": "2026-11-27T16:29:56.621590+00:00"
+    },
+    {
+      "ruta": "src/motor/sens_cierre_horizonte.py",
+      "bytes": 20597,
+      "sha256": "0389c826e1ca0c86e64dc65109e81eb868e526d692a00d8724d8a00435cf1c80",
+      "fecha_modificacion": "2026-11-27T16:29:56.622574+00:00"
+    },
+    {
+      "ruta": "src/motor/sens_costo_descarga.py",
+      "bytes": 3785,
+      "sha256": "c3abf4554826dcaf79314d9d1979996c5caf9156ae2ec15d5de581f3f7408409",
+      "fecha_modificacion": "2026-11-27T16:29:56.621982+00:00"
+    },
+    {
+      "ruta": "src/motor/sens_modelos_pronostico.py",
+      "bytes": 3946,
+      "sha256": "098837d01848b0a5ffa02f099a13785c9fee05934a454a69a1167e8ccfc84dde",
+      "fecha_modificacion": "2026-11-27T16:29:56.622247+00:00"
+    },
+    {
+      "ruta": "src/motor/unir_pcp.py",
+      "bytes": 7537,
+      "sha256": "f406c95d4f17a3b988940f3c6c2a0ff5e21092519451d0a8a0b0797e4944f8d5",
+      "fecha_modificacion": "2026-11-27T16:29:56.624710+00:00"
+    },
+    {
+      "ruta": "src/verificacion/verificar_fisica.py",
+      "bytes": 3368,
+      "sha256": "9bb7b963ea316db7c6e9a7b35d5161742c7dbe3de4b76f1cec9417fae81385b1",
+      "fecha_modificacion": "2026-11-27T16:29:56.625960+00:00"
+    },
+    {
+      "ruta": "tests/test_flags.py",
+      "bytes": 4421,
+      "sha256": "45191faeb4dd852effea72555330ab3123956288f9dc1967f452deca3e6f8407",
+      "fecha_modificacion": "2026-11-27T16:29:56.629127+00:00"
+    }
+  ],
+  "exclusiones": [
+    "directorios ocultos",
+    "MANIFIESTO.json",
+    "CHECKSUMS.txt"
+  ],
+  "nota": "Los archivos de control se excluyen del inventario para evitar referencias circulares. CHECKSUMS.txt verifica también MANIFIESTO.json y no se incluye a sí mismo."
+}

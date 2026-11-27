@@ -1,0 +1,103 @@
+archivo,columna,diferencia_maxima,celdas_diferentes,coincide
+resultados/2026/cobertura_2026.csv,dias,0.0,0,True
+resultados/2026/cobertura_2026.csv,dias_completos,0.0,0,True
+resultados/2026/cobertura_2026.csv,dias_con_pcp,0.0,0,True
+resultados/2026/cobertura_2026.csv,dias_con_motor_h1,0.0,0,True
+resultados/2026/cobertura_2026.csv,pct_sol_rellenado,0.0,0,True
+resultados/2026/control_insumo_2025.csv,horas,0.0,0,True
+resultados/2026/control_insumo_2025.csv,dif_max_cmg_real,0.0,0,True
+resultados/2026/control_insumo_2025.csv,dif_max_pv_mw,0.0,0,True
+resultados/2026/control_insumo_2025.csv,dif_media_pcp_asof,0.0,0,True
+resultados/2026/control_insumo_2025.csv,horas_pcp_distinto_mas_de_1,0.0,0,True
+resultados/2026/escalera_2026.csv,dias_nodo,0.0,0,True
+resultados/2026/escalera_2026.csv,aporte_kUSD,0.19171643144295558,6,False
+resultados/2026/escalera_2026.csv,pct_techo,0.0498048567669116,10,False
+resultados/2026/escalera_2026.csv,ciclos,4.973799150320701e-14,1,False
+resultados/2026/escalera_2026.csv,mwh_descargados,1.4551915228366852e-11,3,False
+resultados/2026/escalera_2026.csv,usd_mwh_descargado,0.027710010240646454,8,False
+resultados/2026/escalera_2026.csv,recorte_mwh,0.0,0,True
+resultados/2026/mae_fuentes_2026.csv,horas,0.0,0,True
+resultados/2026/mae_fuentes_2026.csv,MAE,0.0,0,True
+resultados/2026/mae_fuentes_2026.csv,MAE_pcp_mismas_horas,0.0,0,True
+resultados/2026/mensual_2026.csv,dias,0.0,0,True
+resultados/2026/mensual_2026.csv,aporte_kUSD,0.19171643144304085,7,False
+resultados/2026/mensual_2026.csv,pct_techo,0.06486805483075386,13,False
+resultados/2026/pares_2026.csv,dias_nodo,0.0,0,True
+resultados/2026/pares_2026.csv,diferencia_kUSD,0.19171643144308215,6,False
+resultados/2026/pares_2026.csv,ic95_inf_kUSD,0.5609981245483766,8,False
+resultados/2026/pares_2026.csv,ic95_sup_kUSD,0.1871510832347667,5,False
+resultados/2026/pares_2026.csv,pct_dias_gana,0.21645021645021245,1,False
+resultados/2026/pares_2026.csv,pct_dias_pierde,0.21645021645021245,1,False
+resultados/2026/puente_sep_dic_2025.csv,dias_nodo,0.0,0,True
+resultados/2026/puente_sep_dic_2025.csv,aporte_kUSD,0.0,0,True
+resultados/2026/puente_sep_dic_2025.csv,pct_techo,0.0,0,True
+resultados/2026/puente_sep_dic_2025.csv,ciclos,1.4210854715202004e-14,1,False
+resultados/2026/puente_sep_dic_2025.csv,mwh_descargados,0.0,0,True
+resultados/2026/puente_sep_dic_2025.csv,usd_mwh_descargado,0.0,0,True
+resultados/2026/puente_sep_dic_2025.csv,recorte_mwh,0.0,0,True
+resultados/2026/puente_sep_dic_2025_pares.csv,dias_nodo,0.0,0,True
+resultados/2026/puente_sep_dic_2025_pares.csv,diferencia_kUSD,1.687538997430238e-14,5,False
+resultados/2026/puente_sep_dic_2025_pares.csv,ic95_inf_kUSD,3.552713678800501e-14,6,False
+resultados/2026/puente_sep_dic_2025_pares.csv,ic95_sup_kUSD,4.263256414560601e-14,3,False
+resultados/2026/puente_sep_dic_2025_pares.csv,pct_dias_gana,0.0,0,True
+resultados/2026/puente_sep_dic_2025_pares.csv,pct_dias_pierde,0.0,0,True
+resultados/flags/alertas_diarias.csv,prob_critico,0.0,0,True
+resultados/flags/alertas_diarias.csv,n_senales,0.0,0,True
+resultados/flags/alertas_diarias.csv,precio_alto,0.0,0,True
+resultados/flags/alertas_diarias.csv,spread_extremo,0.0,0,True
+resultados/flags/alertas_diarias.csv,real_media,0.0,0,True
+resultados/flags/alertas_diarias.csv,real_max,0.0,0,True
+resultados/flags/alertas_diarias.csv,real_spread4,0.0,0,True
+resultados/flags/alertas_diarias.csv,pcp_media,0.0,0,True
+resultados/flags/alertas_diarias.csv,pcp_max,0.0,0,True
+resultados/flags/desempeno_por_anio.csv,año,0.0,0,True
+resultados/flags/desempeno_por_anio.csv,días,0.0,0,True
+resultados/flags/desempeno_por_anio.csv,% de los días,0.0,0,True
+resultados/flags/desempeno_por_anio.csv,críticos,0.0,0,True
+resultados/flags/desempeno_por_anio.csv,% críticos en el nivel,0.0,0,True
+resultados/flags/desempeno_por_anio.csv,% de los críticos del año,0.0,0,True
+resultados/flags/desempeno_resumen.csv,año,0.0,0,True
+resultados/flags/desempeno_resumen.csv,días,0.0,0,True
+resultados/flags/desempeno_resumen.csv,críticos,0.0,0,True
+resultados/flags/desempeno_resumen.csv,tasa base %,0.0,0,True
+resultados/flags/desempeno_resumen.csv,precisión rojo %,0.0,0,True
+resultados/flags/desempeno_resumen.csv,veces la tasa base (rojo),0.0,0,True
+resultados/flags/desempeno_resumen.csv,cobertura rojo %,0.0,0,True
+resultados/flags/desempeno_resumen.csv,cobertura rojo+amarillo %,0.0,0,True
+resultados/flags/desempeno_resumen.csv,días en rojo %,0.0,0,True
+resultados/flags/desempeno_resumen.csv,AUC,0.0,0,True
+resultados/flags/desempeno_resumen.csv,Brier,0.0,0,True
+resultados/flags/desempeno_resumen.csv,Brier de la tasa base,0.0,0,True
+resultados/flags/poder_de_cada_senal.csv,año,0.0,0,True
+resultados/flags/poder_de_cada_senal.csv,días activa,0.0,0,True
+resultados/flags/poder_de_cada_senal.csv,% críticos con señal,0.0,0,True
+resultados/flags/poder_de_cada_senal.csv,% críticos sin señal,0.0,0,True
+resultados/flags/poder_de_cada_senal.csv,tasa base %,0.0,0,True
+resultados/flags/valor_por_nivel.csv,año,0.0,0,True
+resultados/flags/valor_por_nivel.csv,días-nodo,0.0,0,True
+resultados/flags/valor_por_nivel.csv,% de los días,0.0,0,True
+resultados/flags/valor_por_nivel.csv,valor perdido frente al techo [kUSD],0.19000000000005457,2,False
+resultados/flags/valor_por_nivel.csv,% del valor perdido del año,0.009999999999999787,2,False
+resultados/flags/valor_por_nivel.csv,valor perdido por día [kUSD],0.010000000000000231,1,False
+resultados/flags/valor_por_nivel.csv,% del techo capturado,0.01999999999999602,2,False
+resultados/flags/valor_por_nivel.csv,aporte del techo por día [kUSD],0.0,0,True
+resultados/consolidado/pct_techo_mensual_2024_2026.csv,base1,0.0,0,True
+resultados/consolidado/pct_techo_mensual_2024_2026.csv,base2,0.0,0,True
+resultados/consolidado/pct_techo_mensual_2024_2026.csv,propuesta,0.0,0,True
+resultados/consolidado/propuesta_vs_base2_2024_2026.csv,año,0.0,0,True
+resultados/consolidado/propuesta_vs_base2_2024_2026.csv,días-nodo,0.0,0,True
+resultados/consolidado/propuesta_vs_base2_2024_2026.csv,propuesta menos Base 2 [kUSD],0.18999999999999995,1,False
+resultados/consolidado/propuesta_vs_base2_2024_2026.csv,IC95 inf [kUSD],0.0,0,True
+resultados/consolidado/propuesta_vs_base2_2024_2026.csv,IC95 sup [kUSD],0.0,0,True
+resultados/consolidado/propuesta_vs_base2_2024_2026.csv,% días que gana,0.0,0,True
+resultados/consolidado/sensibilidades_2024_2025.csv,año,0.0,0,True
+resultados/consolidado/sensibilidades_2024_2025.csv,días,0.0,0,True
+resultados/consolidado/sensibilidades_2024_2025.csv,aporte [kUSD],0.0,0,True
+resultados/consolidado/sensibilidades_2024_2025.csv,% de su techo,0.0,0,True
+resultados/consolidado/sensibilidades_2024_2025.csv,vs referencia [kUSD],0.0,0,True
+resultados/consolidado/sensibilidades_2024_2025.csv,vs referencia [%],0.0,0,True
+resultados/consolidado/sensibilidades_2024_2025.csv,ciclos,0.0,0,True
+resultados/consolidado/tabla_principal_2024_2026.csv,año,0.0,0,True
+resultados/consolidado/tabla_principal_2024_2026.csv,días-nodo,0.0,0,True
+resultados/consolidado/tabla_principal_2024_2026.csv,aporte [kUSD],0.010000000000218279,2,False
+resultados/consolidado/tabla_principal_2024_2026.csv,% del techo,0.0,0,True

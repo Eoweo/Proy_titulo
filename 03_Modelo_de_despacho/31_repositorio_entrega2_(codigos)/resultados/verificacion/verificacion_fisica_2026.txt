@@ -1,0 +1,12 @@
+Verificación física del backtesting 2025-09 a 2026-08 (paso 24): 10 casos, 17134 horas por caso
+
+base0                    fallas 0  balance de energía máx 0.00e+00 MWh  balance de inyección máx 0.00e+00 MW  días bajo el cierre del 50 %: 0 de 714
+base1                    fallas 0  balance de energía máx 0.00e+00 MWh  balance de inyección máx 0.00e+00 MW  días bajo el cierre del 50 %: 714 de 714
+base2                    fallas 0  balance de energía máx 0.00e+00 MWh  balance de inyección máx 0.00e+00 MW  días bajo el cierre del 50 %: 0 de 714
+costo_incurrido          fallas 0  balance de energía máx 0.00e+00 MWh  balance de inyección máx 0.00e+00 MW  días bajo el cierre del 50 %: 704 de 714
+persistencia_24h         fallas 0  balance de energía máx 0.00e+00 MWh  balance de inyección máx 0.00e+00 MW  días bajo el cierre del 50 %: 0 de 708
+persistencia_corte       fallas 0  balance de energía máx 0.00e+00 MWh  balance de inyección máx 0.00e+00 MW  días bajo el cierre del 50 %: 0 de 706
+propuesta_lab_lightgbm   fallas 0  balance de energía máx 0.00e+00 MWh  balance de inyección máx 0.00e+00 MW  días bajo el cierre del 50 %: 0 de 242
+propuesta_motor_h1       fallas 0  balance de energía máx 0.00e+00 MWh  balance de inyección máx 0.00e+00 MW  días bajo el cierre del 50 %: 0 de 502
+propuesta_motor_lgbm     fallas 0  balance de energía máx 0.00e+00 MWh  balance de inyección máx 0.00e+00 MW  días bajo el cierre del 50 %: 0 de 502
+techo                    fallas 0  balance de energía máx 0.00e+00 MWh  balance de inyección máx 0.00e+00 MW  días bajo el cierre del 50 %: 0 de 714
